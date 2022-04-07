@@ -14,8 +14,8 @@ La aplicación ofrece un diseño responsive.
 * Blanco: #FFFFFF
 
 **Secundarios**
-Morado botones claros: #ad9ce9 
-Morado botones oscuras: #4D3582
+* Morado botones claros: #ad9ce9 
+* Morado botones oscuras: #4D3582
 
 **Tipografía**
 * Fuentes: 'Patua One', cursive(link href="https://fonts.googleapis.com/css2?family=Patua+One&display=swap" rel="stylesheet")
