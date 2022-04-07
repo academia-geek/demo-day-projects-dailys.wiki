@@ -42,5 +42,5 @@ En esta sección el usuario podrá visualizar su rendimiento general y de los ú
 En estadísticas hicimos uso de la biblioteca JavaScript Chart.js y de los datos recopilados anteriormente en firebase.
 
 ## **<a name="item7">Emociones</a>**
-En esta sección el usuario podrá seleccionar cómo se ha sentido ese día y se le enviará un mensaje motivador. Estos datos serán almacenados en la base de dato de firebase para luego verse reflejados en estadísticas.
+En esta sección el usuario podrá seleccionar cómo se ha sentido ese día y se le enviará un mensaje motivador. Estos datos serán almacenados en la base de datos de firebase para luego verse reflejados en estadísticas.
 
