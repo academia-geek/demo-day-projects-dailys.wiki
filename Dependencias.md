@@ -1,1 +1,1 @@
-~~~
+### Las dependencias usadas por el equipo Dailys para los distintos componente
