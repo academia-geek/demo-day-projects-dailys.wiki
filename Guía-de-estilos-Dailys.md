@@ -26,14 +26,16 @@ Morado botones oscuras: #4D3582
 * Color letra oscura: #1e1732
 * Color letra claro: # #626262
 
+## Estilos
+**Frameworks**
+* Bootstrap
+* Material UI
 
-* **Paola Barreto** - *Desarrolladora Front-end* - [Paola Barreto](https://github.com/Paolavbm)
-* **Carlos Medina** - *Desarrollador Front-end* - [Carlos Medina](https://github.com/lordkitsune28)
-* **Jefferson Garcia** - *Desarrollador Front-end* - [Jefferson Garcia](https://github.com/jeffcraftje)
+**Pre-procesador css**
+* SASS
 
-
-
-
+**Librerias**
+* Styled-Components
 
 
 
