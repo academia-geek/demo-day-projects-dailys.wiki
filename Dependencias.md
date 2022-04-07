@@ -14,7 +14,7 @@ Las dependencias usadas por el equipo Dailys para los distintos componente de la
 * Cloudinary
 
 ## Formularios
-* yup
+* Yup
 * Formik
 
 ## Librerías
