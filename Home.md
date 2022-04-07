@@ -9,11 +9,5 @@ Dailys es un asistente virtual online que ayuda al usuario a organizar mejor su 
 </div>
 
 <p align="center">
-Texto alineado
-  <b>Links:</b><br>
-  <a href="#">Link 1</a> |
-  <a href="#">Link 2</a> |
-  <a href="#">Link 3</a>
-  <br><br>
   <img src="https://user-images.githubusercontent.com/92685688/162099111-acb68d76-4c52-410a-9400-8eb607c38e98.png">
 </p>
