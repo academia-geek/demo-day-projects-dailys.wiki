@@ -1,6 +1,6 @@
 Las dependencias usadas por el equipo Dailys para los distintos componente de la aplicación fueron.
-
 ## Estilos
+[[estilos|Estilos]]
 * Material mui
  > 1. Date-fns
  > 2. Pickers
