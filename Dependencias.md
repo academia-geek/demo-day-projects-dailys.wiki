@@ -20,7 +20,7 @@ Las dependencias usadas por el equipo Dailys para los distintos componente de la
 ## Librerías
 * React to Print
 * React Calendar
-* React Chartjs 2
+* Chartjs 2
 * React Hot Toast
 * React Uuid
 * React Router Dom
