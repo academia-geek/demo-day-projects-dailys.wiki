@@ -18,12 +18,12 @@ La aplicación ofrece un diseño responsive.
 * Morado botones oscuras: #4D3582
 
 **Tipografía**
-* Fuentes: 'Patua One', cursive(link href="https://fonts.googleapis.com/css2?family=Patua+One&display=swap" rel="stylesheet")
+* Fuentes: 'Patua One', cursive(link href="https://fonts.googleapis.com/css2?family=Patua+One&display=swap")
 * Weights: 200, 500
 
 **Colores primarios de texto**
 * Color letra oscura: #1e1732
-* Color letra claro: # #626262
+* Color letra claro:  #626262
 
 ## Estilos
 **Frameworks**
